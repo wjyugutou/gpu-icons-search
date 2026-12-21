@@ -216,7 +216,7 @@ The code, the training data pipeline and the weights of this project are origina
 [npm-downloads-href]: https://npmx.dev/package/gpu-icons-search
 [bundle-src]: https://img.shields.io/bundlephobia/minzip/gpu-icons-search?style=flat&colorA=080f12&colorB=1fa669&label=minzip
 [bundle-href]: https://bundlephobia.com/result?p=gpu-icons-search
-[license-src]: https://img.shields.io/github/license/antfu/gpu-icons-search.svg?style=flat&colorA=080f12&colorB=1fa669
-[license-href]: https://github.com/antfu/gpu-icons-search/blob/main/LICENSE
+[license-src]: https://img.shields.io/badge/License-MITNC--1.0-red.svg
+[license-href]: https://github.com/the-shop/mitnc/blob/main/LICENSE
 [jsdocs-src]: https://img.shields.io/badge/jsdocs-reference-080f12?style=flat&colorA=080f12&colorB=1fa669
 [jsdocs-href]: https://www.jsdocs.io/package/gpu-icons-search
